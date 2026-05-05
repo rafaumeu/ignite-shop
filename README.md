@@ -15,9 +15,35 @@ Ignite Shop is a modern e-commerce application for buying developer t-shirts, bu
 ---
 
 <p align="center">
+  <a href="https://ignite-shop-rafaels-projects-62f31870.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Demo-00875f?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
   [![Use this template](https://img.shields.io/badge/Use_This_Template-FFCA28?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rafaumeu/ignite-shop/generate)
 </p>
 
+---
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Home_Page-gray900?style=for-the-badge" alt="Home Page" />
+</p>
+
+> 📷 *Add a screenshot of the home page here by dragging an image into this section*
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Product_Detail-gray900?style=for-the-badge" alt="Product Detail" />
+</p>
+
+> 📷 *Add a screenshot of the product detail page here*
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Shopping_Cart-gray900?style=for-the-badge" alt="Shopping Cart" />
+</p>
+
+> 📷 *Add a screenshot of the cart sidebar here*
+
+---
 
 ## 🌟 Features
 
@@ -26,6 +52,7 @@ Ignite Shop is a modern e-commerce application for buying developer t-shirts, bu
 - **Shopping Cart** — Slide-in sidebar with quantity controls and real-time totals
 - **Stripe Checkout** — Secure multi-item payment via Stripe Checkout Sessions
 - **Success Page** — Order confirmation with product details from Stripe
+- **SEO Optimized** — Open Graph, Twitter Cards, and proper meta tags
 - **Responsive Design** — Stitches CSS-in-JS with a custom dark theme
 
 ---
@@ -39,6 +66,7 @@ Ignite Shop is a modern e-commerce application for buying developer t-shirts, bu
   <img src="https://img.shields.io/badge/Stitches-000000?style=for-the-badge&logo=css3&logoColor=white" alt="Stitches">
   <img src="https://img.shields.io/badge/Keen_Slider-FF6B6B?style=for-the-badge" alt="Keen Slider">
   <img src="https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
 ---
@@ -50,7 +78,8 @@ ignite-shop/
 ├── src/
 │   ├── assets/              # Static assets (logo SVG)
 │   ├── components/          # UI components
-│   │   └── CartSidebar.tsx  # Shopping cart slide-in drawer
+│   │   ├── CartSidebar.tsx  # Shopping cart slide-in drawer
+│   │   └── Footer.tsx      # Site footer with author links
 │   ├── contexts/            # React contexts
 │   │   └── CartContext.tsx  # Cart state management
 │   ├── lib/                 # Library configuration
@@ -61,7 +90,7 @@ ignite-shop/
 │   │   ├── product/
 │   │   │   └── [id].tsx     # Product detail (SSG + ISR)
 │   │   ├── _app.tsx         # App shell with cart provider
-│   │   ├── _document.tsx    # Custom document (Stitches SSR)
+│   │   ├── _document.tsx    # Custom document (Stitches SSR + SEO)
 │   │   ├── index.tsx        # Home — product carousel
 │   │   └── success.tsx      # Checkout success (SSR)
 │   └── styles/              # Stitches design system
@@ -135,5 +164,11 @@ This project is licensed under the [MIT License](LICENSE).
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FFCA28&height=100&section=footer"/>
-  <br/><sub>Built with ❤️ by <a href="https://github.com/rafaumeu">Rafael Zendron</a></sub>
+  <br/>
+  <sub>Built with ❤️ by <a href="https://github.com/rafaumeu">Rafael Zendron</a></sub>
+  <br/>
+  <sub>
+    <a href="https://github.com/rafaumeu">GitHub</a> •
+    <a href="https://portfoliodev-blush-pi.vercel.app">Portfolio</a>
+  </sub>
 </div>
