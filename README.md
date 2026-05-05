@@ -18,7 +18,7 @@ Ignite Shop is a modern e-commerce application for buying developer t-shirts, bu
   <a href="https://ignite-shop-rafaels-projects-62f31870.vercel.app">
     <img src="https://img.shields.io/badge/Live_Demo-00875f?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
   </a>
-  [![Use this template](https://img.shields.io/badge/Use_This_Template-FFCA28?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rafaumeu/ignite-shop/generate)
+  <a href="https://github.com/rafaumeu/ignite-shop/generate"><img src="https://img.shields.io/badge/Use_This_Template-FFCA28?style=for-the-badge&logo=github&logoColor=white" alt="Use this template"/></a>
 </p>
 
 ---
