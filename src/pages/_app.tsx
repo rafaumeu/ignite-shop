@@ -1,10 +1,12 @@
 import { AppProps } from 'next/app'
+import Head from 'next/head'
 import { globalStyles } from '../styles/global'
 import logoImg from '../assets/logo.svg'
-import { Container, Header, CartButton, CartItemCount } from '../styles/pages/app'
+import { Container, Header, CartButton, CartItemCount, MainContent } from '../styles/pages/app'
 import Image from 'next/image'
 import { CartProvider, useCart } from '../contexts/CartContext'
 import { CartSidebar } from '../components/CartSidebar'
+import { Footer } from '../components/Footer'
 import { Analytics } from '@vercel/analytics/react'
 
 globalStyles()
@@ -54,9 +56,15 @@ function HeaderContent() {
 export default function App({ Component, pageProps }: AppProps) {
   return (
     <CartProvider>
+      <Head>
+        <title>Ignite Shop — Premium T-shirts | Next.js E-Commerce</title>
+      </Head>
       <Container>
         <HeaderContent />
-        <Component {...pageProps} />
+        <MainContent>
+          <Component {...pageProps} />
+        </MainContent>
+        <Footer />
       </Container>
       <CartSidebar />
       <Analytics />

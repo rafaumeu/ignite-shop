@@ -4,8 +4,12 @@ export const Container = styled('div', {
   display: 'flex',
   flexDirection: 'column',
   alignItems: 'flex-start',
-  justifyContent: 'center',
   minHeight: '100vh',
+})
+
+export const MainContent = styled('main', {
+  flex: 1,
+  width: '100%',
 })
 
 export const Header = styled('header', {
